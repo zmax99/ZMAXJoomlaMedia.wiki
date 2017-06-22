@@ -1,1 +1,1 @@
-Horizontal rules are created by placing three or more hyphens, asterisks or underscores on a line by themselves. Spaces are allowed between the hyphens, asterisks or underscores.
+让我们以前做一个适合国人使用的媒体管理组件！我们开源，但并不免费！
