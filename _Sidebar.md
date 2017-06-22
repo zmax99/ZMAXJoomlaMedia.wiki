@@ -1,1 +1,1 @@
-Markdown supports two header formats. The wiki editor uses the “atx’-style headers. Simply prefix your header text with the number of # characters to specify heading depth. For example: # Header 1, ## Header 2 and ### Header 3 will be progressively smaller headers. You may end your headers with any number of hashes.
+ZMAX程序人，中国专业的Joomla扩展开发商！
